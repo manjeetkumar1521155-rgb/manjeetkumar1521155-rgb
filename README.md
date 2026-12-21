@@ -1,4 +1,4 @@
-<div align="center"><img src="assets/profile-banner.png" alt="Manjeet Kumar - Developer Profile Banner" width="100%">Hey there! I'm Manjeet Kumar 👋
+ I'm Manjeet Kumar 👋
 BCA Student | Aspiring Software Developer | Tech Enthusiast
 <p>
   <a href="https://github.com/manjeetkumar1521155-rgb"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
